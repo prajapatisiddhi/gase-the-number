@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Guess the Number Game</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <link rel="stylesheet" href="../game/style.css" />
+</head>
+<body class="bg-dark text-white">
+
+  <div class="container text-center mt-5" data-aos="fade-down">
+    <h1 class="mb-4">🎯 Guess The Number</h1>
+    <p class="lead">Guess a number between <strong>1</strong> and <strong>100</strong></p>
+    
+    <div class="input-group mb-3 w-50 mx-auto" data-aos="zoom-in">
+      <input type="number" id="guessInput" class="form-control" placeholder="Enter your guess" />
+      <button class="btn btn-success" onclick="checkGuess()">Submit</button>
+    </div>
+
+    <p id="message" class="fs-5" data-aos="fade-up"></p>
+    <p>Attempts: <span id="attempts">0</span></p>
+
+    <button class="btn btn-warning mt-3" onclick="resetGame()">🔁 Reset Game</button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="../game/script.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>
